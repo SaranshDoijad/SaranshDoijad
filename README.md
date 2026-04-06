@@ -1,3 +1,5 @@
+
+<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/5274fdef-e70d-4cc6-80f2-7732bb93beab" />
 <h1 align="center">Hi 👋, I'm Saransh Doijad</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
