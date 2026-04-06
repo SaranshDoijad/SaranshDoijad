@@ -1,4 +1,4 @@
-<img width="3840" height="1080" alt="image" src="https://github.com/user-attachments/assets/435a2ff3-ccfb-449a-af65-62d0ef4449d6" />## Hi there 👋
+## Hi there 👋
 
 <!--
 **SaranshDoijad/SaranshDoijad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
